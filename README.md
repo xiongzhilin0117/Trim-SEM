@@ -42,7 +42,3 @@ beta_robust = model.beta_robust_
 print("Robust coefficients:", beta_robust)
 ```
 To generate other synthetic scenarios, call generate_scenario2(), generate_scenario3(), etc.
-
-
-## Contact
-If you have any questions, please contact aihuahan@zuel.edu.cn.
